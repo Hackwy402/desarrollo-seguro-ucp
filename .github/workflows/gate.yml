@@ -10,7 +10,7 @@ name: Security Gate (SCA + IA)
 #   gh variable set GATE_AI_BASE_URL -b 'https://api.groq.com/openai/v1'
 #   gh variable set GATE_AI_MODEL    -b 'llama-3.3-70b-versatile'
 # Sin el secret, el gate igual escanea y bloquea; solo se omite la parte de IA.
-
+#
 on:
   pull_request:
     paths:
